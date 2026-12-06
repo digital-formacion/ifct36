@@ -1,0 +1,5 @@
+codigo;tipo;titulo;destino
+u1-01;Ejecuta;Cuaderno de la unidad: referencias, condicionales, búsquedas, financieras y optimización;lab/lab/index.html?path=u1/u1-01.ipynb
+u1-02;Compruébalo;Test de la unidad: herramientas y funciones de nivel medio;tests/u1-02.json
+u2-01;Ejecuta;Cuaderno de la unidad: tablas dinámicas, préstamos, escenarios y liquidaciones;lab/lab/index.html?path=u2/u2-01.ipynb
+u2-02;Compruébalo;Test de la unidad: herramientas y funciones avanzadas;tests/u2-02.json

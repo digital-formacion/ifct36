@@ -1,0 +1,125 @@
+{
+ "titulo": "Test de la unidad: herramientas y funciones avanzadas",
+ "preguntas": [
+  {
+   "p": "Quieres ver qué parte de los kilos totales aporta cada producto en una tabla dinámica. ¿Qué opción usas?",
+   "o": [
+    "Resumir valores por: promedio",
+    "Mostrar valores como: % del total general",
+    "Un campo calculado =kg/total",
+    "Un filtro de valor"
+   ],
+   "c": 1,
+   "e": "La opción cambia la presentación, no el dato.",
+   "a": "2.1.1"
+  },
+  {
+   "p": "Un campo calculado =kg*precio_kg da resultados absurdos. ¿Por qué?",
+   "o": [
+    "Porque hay que actualizar la tabla",
+    "Porque la fórmula se aplica a las sumas de los campos, no fila a fila",
+    "Porque los campos calculados no admiten multiplicaciones",
+    "Porque falta el formato de número"
+   ],
+   "c": 1,
+   "e": "Los cálculos por fila se añaden como columna del origen.",
+   "a": "2.1.4"
+  },
+  {
+   "p": "¿Qué significa A2# en una fórmula?",
+   "o": [
+    "La celda A2 en formato de número",
+    "Todo el rango desbordado por la fórmula de A2",
+    "Un error de desbordamiento",
+    "La columna A entera"
+   ],
+   "c": 1,
+   "e": "El operador # se refiere al resultado desbordado.",
+   "a": "2.2"
+  },
+  {
+   "p": "Guardas como .xlsx un libro con macros. ¿Qué pasa?",
+   "o": [
+    "Las macros se pierden",
+    "Nada: el formato .xlsx admite macros",
+    "Excel las convierte en fórmulas",
+    "Las macros se guardan cifradas"
+   ],
+   "c": 0,
+   "e": "Los libros con macros se guardan como .xlsm.",
+   "a": "2.3.1"
+  },
+  {
+   "p": "Recibes un Excel de un remitente desconocido que te pide habilitar el contenido. ¿Qué haces?",
+   "o": [
+    "Lo habilito para ver la factura",
+    "Lo guardo en una ubicación de confianza",
+    "Desactivo la seguridad de macros",
+    "No lo habilito, lo borro y aviso"
+   ],
+   "c": 3,
+   "e": "Las macros pueden hacer casi cualquier cosa en el equipo.",
+   "a": "2.3.6"
+  },
+  {
+   "p": "¿Qué indica una TIR del 7,73 % si exiges un 5 %?",
+   "o": [
+    "Que el VAN es negativo",
+    "Que se pierde un 2,73 %",
+    "Que hay que pedir un préstamo",
+    "Que la inversión rinde más que lo exigido y su VAN es positivo"
+   ],
+   "c": 3,
+   "e": "La TIR es la tasa que anula el VAN.",
+   "a": "2.4.1"
+  },
+  {
+   "p": "¿Qué diferencia hay entre TRUNCAR(-3,7) y ENTERO(-3,7)?",
+   "o": [
+    "TRUNCAR da -3 y ENTERO da -4",
+    "Las dos dan -3",
+    "TRUNCAR da -4 y ENTERO da -3",
+    "Las dos dan -4"
+   ],
+   "c": 0,
+   "e": "ENTERO redondea hacia abajo; TRUNCAR quita decimales.",
+   "a": "2.4.2"
+  },
+  {
+   "p": "¿Qué requisito tiene Datos > Subtotal?",
+   "o": [
+    "Que haya una tabla dinámica",
+    "Que los datos estén ordenados por la columna de agrupación y no sean una tabla de Excel",
+    "Que los datos estén en una tabla de Excel",
+    "Que no haya fechas"
+   ],
+   "c": 1,
+   "e": "Ordena primero y convierte la tabla en rango.",
+   "a": "2.5.7"
+  },
+  {
+   "p": "En VBA, ¿qué hace Option Explicit?",
+   "o": [
+    "Protege el código con contraseña",
+    "Hace que el código se ejecute más rápido",
+    "Muestra los errores en la hoja",
+    "Obliga a declarar todas las variables"
+   ],
+   "c": 3,
+   "e": "Un nombre mal escrito se detecta al compilar.",
+   "a": "2.7.3"
+  },
+  {
+   "p": "En un procedimiento de evento que borra la celda cambiada, ¿por qué se pone EnableEvents = False?",
+   "o": [
+    "Para que el usuario no pueda escribir",
+    "Para que la macro no se pueda interrumpir",
+    "Para acelerar el recálculo",
+    "Para que el borrado no vuelva a lanzar el mismo evento"
+   ],
+   "c": 3,
+   "e": "Borrar la celda es otro cambio.",
+   "a": "2.7.12"
+  }
+ ]
+}

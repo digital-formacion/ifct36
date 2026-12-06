@@ -1,0 +1,125 @@
+{
+ "titulo": "Test de la unidad: herramientas y funciones de nivel medio",
+ "preguntas": [
+  {
+   "p": "Copias la fórmula =B3*$K$1 una fila más abajo. ¿Qué queda?",
+   "o": [
+    "=B3*$K$2",
+    "=B3*$K$1",
+    "=B4*$K$1",
+    "=B4*$K$2"
+   ],
+   "c": 2,
+   "e": "Lo que lleva dólar queda fijo; lo demás se desplaza.",
+   "a": "1.1.3"
+  },
+  {
+   "p": "¿Qué ventaja tiene la referencia Entregas[kg] frente a G2:G1804?",
+   "o": [
+    "Se calcula más deprisa",
+    "Evita los errores de división entre cero",
+    "Abarca siempre toda la columna de la tabla, aunque se añadan filas",
+    "Solo funciona en la hoja Entregas"
+   ],
+   "c": 2,
+   "e": "Las referencias estructuradas crecen con la tabla.",
+   "a": "1.1.3"
+  },
+  {
+   "p": "¿Por qué conviene definir el IVA como un nombre en lugar de escribir 0,04 en cada fórmula?",
+   "o": [
+    "Porque Excel no admite decimales en las fórmulas",
+    "Porque así no se puede cambiar",
+    "Porque si cambia, se corrige en un solo lugar",
+    "Porque las constantes con nombre ocupan menos memoria"
+   ],
+   "c": 2,
+   "e": "Los parámetros, con nombre y en un único sitio.",
+   "a": "1.2"
+  },
+  {
+   "p": "En SUMAR.SI.CONJUNTO, ¿dónde va el rango que se suma?",
+   "o": [
+    "En el primer argumento",
+    "En el segundo argumento",
+    "En el último argumento",
+    "No se indica: se suma el rango de criterios"
+   ],
+   "c": 0,
+   "e": "En SUMAR.SI va al final; en SUMAR.SI.CONJUNTO, al principio.",
+   "a": "1.3"
+  },
+  {
+   "p": "BUSCARX no encuentra el código S999. ¿Qué devuelve?",
+   "o": [
+    "El valor más parecido",
+    "Cero",
+    "Una celda vacía",
+    "#N/D, salvo que se indique un valor para cuando no se encuentra"
+   ],
+   "c": 3,
+   "e": "El cuarto argumento de BUSCARX evita el #N/D.",
+   "a": "1.4"
+  },
+  {
+   "p": "Una regla de formato condicional para A2:A13 usa la fórmula =$C2>6%. ¿Por qué lleva dólar la C?",
+   "o": [
+    "Para que todas las celdas miren la columna C de su propia fila",
+    "Porque las reglas solo admiten referencias absolutas",
+    "Para que todas miren la celda C2",
+    "Para que la regla se aplique también a la columna C"
+   ],
+   "c": 0,
+   "e": "La fila se desplaza; la columna queda fija.",
+   "a": "1.5"
+  },
+  {
+   "p": "En el rango de criterios de un filtro avanzado hay dos filas de condiciones. ¿Cómo se combinan?",
+   "o": [
+    "Solo se usa la primera fila",
+    "Con «y»: deben cumplirse las dos filas",
+    "Con «o»: basta con que se cumpla una de las filas",
+    "Se suman los resultados de cada fila"
+   ],
+   "c": 2,
+   "e": "En la misma fila, «y»; en filas distintas, «o».",
+   "a": "1.7.2"
+  },
+  {
+   "p": "Has añadido entregas a la tabla de origen de una tabla dinámica. ¿Qué tienes que hacer?",
+   "o": [
+    "Crearla de nuevo",
+    "Cambiar el rango de origen",
+    "Actualizar la tabla dinámica",
+    "Nada: se recalcula sola"
+   ],
+   "c": 2,
+   "e": "Las tablas dinámicas no se recalculan solas.",
+   "a": "1.8"
+  },
+  {
+   "p": "¿Por qué SI.ND es más prudente que SI.ERROR para tratar una búsqueda?",
+   "o": [
+    "Porque solo captura #N/D y deja ver otros errores que avisan de fallos reales",
+    "Porque también corrige el valor buscado",
+    "Porque devuelve siempre cero",
+    "Porque es más rápida"
+   ],
+   "c": 0,
+   "e": "Captura solo el error que esperas.",
+   "a": "1.9.1"
+  },
+  {
+   "p": "Quieres repartir kilos entre clientes con mínimos y máximos para lograr el mayor margen. ¿Qué herramienta usas?",
+   "o": [
+    "Solver",
+    "Una tabla dinámica",
+    "El relleno rápido",
+    "Buscar objetivo"
+   ],
+   "c": 0,
+   "e": "Buscar objetivo cambia una sola celda; Solver optimiza varias con restricciones.",
+   "a": "1.12"
+  }
+ ]
+}

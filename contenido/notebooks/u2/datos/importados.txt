@@ -1,0 +1,9 @@
+﻿codigo;nombre;telefono;alta
+V-01;lozano Marín, GINÉS;640872341;11/7/1986
+V-02; Salmerón Camacho,Andrés;643470205;3/5/1986
+V-03;YELO  pérez , Pascual;668890843;1/6/1982
+V-04;  SALMERÓN VALCÁRCEL,  fuensanta ;689541735;9/2/1994
+V-05;cano Navarro, JOAQUÍN;677793497;5/1/2004
+V-06; Ruiz Sánchez,Pilar;638481738;15/11/2000
+V-07;RUIZ  gómez , Pascual;688824719;26/6/1992
+V-08;  ABELLÁN MORCILLO,  salvador ;696802694;11/4/1983
